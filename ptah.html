@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ptah Online Photoshop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #3498db;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        #hero {
+            background-color: #2ecc71;
+            color: #fff;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        #hero button {
+            background-color: #fff;
+            color: #2ecc71;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #services {
+            background-color: #fff;
+            padding: 2rem;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        #contact {
+            background-color: #3498db;
+            color: #fff;
+            padding: 2rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ptah Online Photoshop</h1>
+        <p>Welcome to our website!</p>
+    </header>
+    <main>
+        <section id="hero">
+            <h2>Edit Your Photos with Us!</h2>
+            <p>Get professional photo editing services from Ptah Online Photoshop.</p>
+            <button>Contact Us</button>
+        </section>
+        <section id="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Photo Retouching</li>
+                <li>Color Correction</li>
+                <li>Background Removal</li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h2>Get in Touch</h2>
+            <p>Call/SMS/WhatsApp: 0793077695</p>
+        </section>
+    </main>
+    <script>
+        // Add event listener to the "Contact Us" button
+        document.querySelector('button').addEventListener('click', () => {
+            // Open the contact section
+            document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
